@@ -1,24 +1,22 @@
 import { createAsyncThunk, createSlice } from '@reduxjs/toolkit';
-import axios from 'axios';
-
-const axiosInstance = axios.create({ baseURL: 'http://localhost:3001/' });
+import { directorsApi, getErrorMessage } from '../../api';
 
 export const getDirectorsThunk = createAsyncThunk(
   'directors',
-  async ({ director_ids = [] }, ThunkAPI) => {
+  async ({ director_ids = [] }, { rejectWithValue }) => {
     try {
       if (!director_ids.length) {
         return [];
       }
 
-      const { data } = await axiosInstance.get('/directors', {
+      const { data } = await directorsApi.getDirectors({
         params: { id: director_ids },
         paramsSerializer: { indexes: null },
       });
 
       return data;
     } catch (err) {
-      return ThunkAPI.rejectWithValue({ message: err.message });
+      return rejectWithValue(getErrorMessage(err));
     }
   }
 );
