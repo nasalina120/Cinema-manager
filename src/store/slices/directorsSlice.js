@@ -3,17 +3,9 @@ import { directorsApi, getErrorMessage } from '../../api';
 
 export const getDirectorsThunk = createAsyncThunk(
   'directors',
-  async ({ director_ids = [] }, { rejectWithValue }) => {
+  async (_, { rejectWithValue }) => {
     try {
-      if (!director_ids.length) {
-        return [];
-      }
-
-      const { data } = await directorsApi.getDirectors({
-        params: { id: director_ids },
-        paramsSerializer: { indexes: null },
-      });
-
+      const { data } = await directorsApi.getDirectors();
       return data;
     } catch (err) {
       return rejectWithValue(getErrorMessage(err));
@@ -47,6 +39,6 @@ const directorsSlice = createSlice({
   },
 });
 
-const { reducers, actions } = directorsSlice;
+const { reducer } = directorsSlice;
 
-export default reducers;
+export default reducer;

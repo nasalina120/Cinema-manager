@@ -11,13 +11,27 @@
 
 .middle
   display: grid
-  grid-template-columns: 200px 1fr 250px
+  grid-template-columns: 200px minmax(0, 1fr) 350px
   gap: 10px
   padding: 10px
+  min-height: 0
+
+  @media (max-width: 1050px)
+    grid-template-columns: 200px minmax(0, 1fr)
+    grid-template-rows: minmax(0, 1fr) auto
+
+    & > :last-child
+      grid-column: 1 / -1
+
+  @media (max-width: 680px)
+    grid-template-columns: minmax(0, 1fr)
+    grid-template-rows: auto minmax(0, 1fr) auto
 
 .main
   border: 2px solid #c62828
-  display: flex
-  align-items: center
-  justify-content: center
   padding: 10px
+  min-height: 0
+  overflow: hidden
+  display: flex
+  flex-direction: column
+

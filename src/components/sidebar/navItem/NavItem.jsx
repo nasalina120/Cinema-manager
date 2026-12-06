@@ -1,4 +1,3 @@
-import React from 'react';
 import { NavLink } from 'react-router-dom';
 import style from './navItem.module.sass';
 import classNames from 'classnames';
