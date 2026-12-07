@@ -225,6 +225,72 @@
       "country": "США",
       "foundedYear": 1935,
       "logo": "/images/studios/20th-century-fox.png"
+    },
+    {
+      "id": "5",
+      "name": "Universal Pictures",
+      "country": "США",
+      "foundedYear": 1912
+    },
+    {
+      "id": "6",
+      "name": "Columbia Pictures",
+      "country": "США",
+      "foundedYear": 1918
+    },
+    {
+      "id": "7",
+      "name": "Walt Disney Pictures",
+      "country": "США",
+      "foundedYear": 1923
+    },
+    {
+      "id": "8",
+      "name": "Metro-Goldwyn-Mayer",
+      "country": "США",
+      "foundedYear": 1924
+    },
+    {
+      "id": "9",
+      "name": "Lionsgate Films",
+      "country": "США",
+      "foundedYear": 1997
+    },
+    {
+      "id": "10",
+      "name": "A24",
+      "country": "США",
+      "foundedYear": 2012
+    },
+    {
+      "id": "11",
+      "name": "New Line Cinema",
+      "country": "США",
+      "foundedYear": 1967
+    },
+    {
+      "id": "12",
+      "name": "DreamWorks Pictures",
+      "country": "США",
+      "foundedYear": 1994
+    },
+    {
+      "id": "13",
+      "name": "Pixar Animation Studios",
+      "country": "США",
+      "foundedYear": 1986
+    },
+    {
+      "id": "14",
+      "name": "Studio Ghibli",
+      "country": "Японія",
+      "foundedYear": 1985
+    },
+    {
+      "id": "15",
+      "name": "Marvel Studios",
+      "country": "США",
+      "foundedYear": 1993
     }
   ],
   "actors": [
@@ -278,19 +344,19 @@
       "full_name": "Джеймс Кемерон",
       "birth_date": "1954-08-16"
     },
-        {
+    {
       "id": "5",
       "img": "images/directors/Cameron.webp",
       "full_name": "Джеймс Кемерон",
       "birth_date": "1954-08-16"
     },
-        {
+    {
       "id": "6",
       "img": "images/directors/Cameron.webp",
       "full_name": "Джеймс Кемерон",
       "birth_date": "1954-08-16"
     },
-        {
+    {
       "id": "7",
       "img": "images/directors/Cameron.webp",
       "full_name": "Джеймс Кемерон",
