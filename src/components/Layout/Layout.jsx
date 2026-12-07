@@ -11,12 +11,13 @@ function Layout () {
     <div className={styles.layout}>
       <Header />
       <div className={styles.middle}>
-        <Sidebar />
+        <Sidebar className={styles.sidebar} />
         <main className={styles.main}>
           <Outlet />
         </main>
-        <ServicePanel />
+        <ServicePanel className={styles.service} />
       </div>
+
       <Footer />
     </div>
   );
