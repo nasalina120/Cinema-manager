@@ -262,16 +262,37 @@
     },
     {
       "id": "2",
+      "img": "images/directors/Nolan.jpg",
       "full_name": "Крістофер Нолан",
       "birth_date": "1970-07-30"
     },
     {
       "id": "3",
+      "img": "images/directors/Wilnev.jpg",
       "full_name": "Дені Вільнев",
       "birth_date": "1967-10-03"
     },
     {
       "id": "4",
+      "img": "images/directors/Cameron.webp",
+      "full_name": "Джеймс Кемерон",
+      "birth_date": "1954-08-16"
+    },
+        {
+      "id": "5",
+      "img": "images/directors/Cameron.webp",
+      "full_name": "Джеймс Кемерон",
+      "birth_date": "1954-08-16"
+    },
+        {
+      "id": "6",
+      "img": "images/directors/Cameron.webp",
+      "full_name": "Джеймс Кемерон",
+      "birth_date": "1954-08-16"
+    },
+        {
+      "id": "7",
+      "img": "images/directors/Cameron.webp",
       "full_name": "Джеймс Кемерон",
       "birth_date": "1954-08-16"
     }

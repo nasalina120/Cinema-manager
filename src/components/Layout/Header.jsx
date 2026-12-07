@@ -1,6 +1,6 @@
-import { UserCircleIcon, Cog6ToothIcon } from '@heroicons/react/24/solid';
-import Logo from '../UI/Logo';
 import styles from './Header.module.sass';
+import Logo from '../UI/Logo';
+import { UserCircleIcon, Cog6ToothIcon } from '@heroicons/react/24/solid';
 
 function Header () {
   return (
