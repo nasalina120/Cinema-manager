@@ -291,6 +291,420 @@
       "name": "Marvel Studios",
       "country": "США",
       "foundedYear": 1993
+    },
+    {
+      "id": "16",
+      "name": "Lucasfilm",
+      "country": "США",
+      "foundedYear": 1971
+    },
+    {
+      "id": "17",
+      "name": "Miramax",
+      "country": "США",
+      "foundedYear": 1979
+    },
+    {
+      "id": "18",
+      "name": "Focus Features",
+      "country": "США",
+      "foundedYear": 2002
+    },
+    {
+      "id": "19",
+      "name": "Searchlight Pictures",
+      "country": "США",
+      "foundedYear": 1994
+    },
+    {
+      "id": "20",
+      "name": "Summit Entertainment",
+      "country": "США",
+      "foundedYear": 1991
+    },
+    {
+      "id": "21",
+      "name": "Blumhouse Productions",
+      "country": "США",
+      "foundedYear": 2000
+    },
+    {
+      "id": "22",
+      "name": "Working Title Films",
+      "country": "Велика Британія",
+      "foundedYear": 1983
+    },
+    {
+      "id": "23",
+      "name": "StudioCanal",
+      "country": "Франція",
+      "foundedYear": 1988
+    },
+    {
+      "id": "24",
+      "name": "Gaumont",
+      "country": "Франція",
+      "foundedYear": 1895
+    },
+    {
+      "id": "25",
+      "name": "Pathé",
+      "country": "Франція",
+      "foundedYear": 1896
+    },
+    {
+      "id": "26",
+      "name": "Amblin Entertainment",
+      "country": "США",
+      "foundedYear": 1981
+    },
+    {
+      "id": "27",
+      "name": "Syncopy",
+      "country": "Велика Британія",
+      "foundedYear": 2001
+    },
+    {
+      "id": "28",
+      "name": "Bad Robot Productions",
+      "country": "США",
+      "foundedYear": 2001
+    },
+    {
+      "id": "29",
+      "name": "Plan B Entertainment",
+      "country": "США",
+      "foundedYear": 2001
+    },
+    {
+      "id": "30",
+      "name": "Scott Free Productions",
+      "country": "Велика Британія",
+      "foundedYear": 1995
+    },
+    {
+      "id": "31",
+      "name": "Imagine Entertainment",
+      "country": "США",
+      "foundedYear": 1986
+    },
+    {
+      "id": "32",
+      "name": "Regency Enterprises",
+      "country": "США",
+      "foundedYear": 1982
+    },
+    {
+      "id": "33",
+      "name": "Village Roadshow Pictures",
+      "country": "Австралія",
+      "foundedYear": 1986
+    },
+    {
+      "id": "34",
+      "name": "Relativity Media",
+      "country": "США",
+      "foundedYear": 2004
+    },
+    {
+      "id": "35",
+      "name": "STX Entertainment",
+      "country": "США",
+      "foundedYear": 2014
+    },
+    {
+      "id": "36",
+      "name": "Neon",
+      "country": "США",
+      "foundedYear": 2017
+    },
+    {
+      "id": "37",
+      "name": "Annapurna Pictures",
+      "country": "США",
+      "foundedYear": 2011
+    },
+    {
+      "id": "38",
+      "name": "Bleecker Street",
+      "country": "США",
+      "foundedYear": 2014
+    },
+    {
+      "id": "39",
+      "name": "IFC Films",
+      "country": "США",
+      "foundedYear": 2000
+    },
+    {
+      "id": "40",
+      "name": "Magnolia Pictures",
+      "country": "США",
+      "foundedYear": 2001
+    },
+    {
+      "id": "41",
+      "name": "Sony Pictures Classics",
+      "country": "США",
+      "foundedYear": 1992
+    },
+    {
+      "id": "42",
+      "name": "TriStar Pictures",
+      "country": "США",
+      "foundedYear": 1982
+    },
+    {
+      "id": "43",
+      "name": "Screen Gems",
+      "country": "США",
+      "foundedYear": 1948
+    },
+    {
+      "id": "44",
+      "name": "Touchstone Pictures",
+      "country": "США",
+      "foundedYear": 1984
+    },
+    {
+      "id": "45",
+      "name": "Hollywood Pictures",
+      "country": "США",
+      "foundedYear": 1989
+    },
+    {
+      "id": "46",
+      "name": "United Artists",
+      "country": "США",
+      "foundedYear": 1919
+    },
+    {
+      "id": "47",
+      "name": "Orion Pictures",
+      "country": "США",
+      "foundedYear": 1978
+    },
+    {
+      "id": "48",
+      "name": "Castle Rock Entertainment",
+      "country": "США",
+      "foundedYear": 1987
+    },
+    {
+      "id": "49",
+      "name": "Spyglass Media Group",
+      "country": "США",
+      "foundedYear": 1998
+    },
+    {
+      "id": "50",
+      "name": "Lakeshore Entertainment",
+      "country": "США",
+      "foundedYear": 1994
+    },
+    {
+      "id": "51",
+      "name": "Participant",
+      "country": "США",
+      "foundedYear": 2004
+    },
+    {
+      "id": "52",
+      "name": "Walden Media",
+      "country": "США",
+      "foundedYear": 2001
+    },
+    {
+      "id": "53",
+      "name": "Alcon Entertainment",
+      "country": "США",
+      "foundedYear": 1997
+    },
+    {
+      "id": "54",
+      "name": "FilmNation Entertainment",
+      "country": "США",
+      "foundedYear": 2008
+    },
+    {
+      "id": "55",
+      "name": "LD Entertainment",
+      "country": "США",
+      "foundedYear": 2007
+    },
+    {
+      "id": "56",
+      "name": "Toho",
+      "country": "Японія",
+      "foundedYear": 1932
+    },
+    {
+      "id": "57",
+      "name": "Toei Company",
+      "country": "Японія",
+      "foundedYear": 1951
+    },
+    {
+      "id": "58",
+      "name": "Shochiku",
+      "country": "Японія",
+      "foundedYear": 1895
+    },
+    {
+      "id": "59",
+      "name": "CJ Entertainment",
+      "country": "Південна Корея",
+      "foundedYear": 1995
+    },
+    {
+      "id": "60",
+      "name": "Showbox",
+      "country": "Південна Корея",
+      "foundedYear": 1996
+    },
+    {
+      "id": "61",
+      "name": "Lotte Entertainment",
+      "country": "Південна Корея",
+      "foundedYear": 2003
+    },
+    {
+      "id": "62",
+      "name": "Film4 Productions",
+      "country": "Велика Британія",
+      "foundedYear": 1982
+    },
+    {
+      "id": "63",
+      "name": "BBC Film",
+      "country": "Велика Британія",
+      "foundedYear": 1990
+    },
+    {
+      "id": "64",
+      "name": "Hammer Film Productions",
+      "country": "Велика Британія",
+      "foundedYear": 1934
+    },
+    {
+      "id": "65",
+      "name": "Aardman Animations",
+      "country": "Велика Британія",
+      "foundedYear": 1972
+    },
+    {
+      "id": "66",
+      "name": "Constantin Film",
+      "country": "Німеччина",
+      "foundedYear": 1950
+    },
+    {
+      "id": "67",
+      "name": "Bavaria Film",
+      "country": "Німеччина",
+      "foundedYear": 1919
+    },
+    {
+      "id": "68",
+      "name": "UFA",
+      "country": "Німеччина",
+      "foundedYear": 1917
+    },
+    {
+      "id": "69",
+      "name": "Cinecittà",
+      "country": "Італія",
+      "foundedYear": 1937
+    },
+    {
+      "id": "70",
+      "name": "Titanus",
+      "country": "Італія",
+      "foundedYear": 1904
+    },
+    {
+      "id": "71",
+      "name": "EuropaCorp",
+      "country": "Франція",
+      "foundedYear": 1999
+    },
+    {
+      "id": "72",
+      "name": "MK2",
+      "country": "Франція",
+      "foundedYear": 1974
+    },
+    {
+      "id": "73",
+      "name": "Why Not Productions",
+      "country": "Франція",
+      "foundedYear": 1990
+    },
+    {
+      "id": "74",
+      "name": "El Deseo",
+      "country": "Іспанія",
+      "foundedYear": 1985
+    },
+    {
+      "id": "75",
+      "name": "Zentropa",
+      "country": "Данія",
+      "foundedYear": 1992
+    },
+    {
+      "id": "76",
+      "name": "Nordisk Film",
+      "country": "Данія",
+      "foundedYear": 1906
+    },
+    {
+      "id": "77",
+      "name": "Illumination",
+      "country": "США",
+      "foundedYear": 2007
+    },
+    {
+      "id": "78",
+      "name": "Laika",
+      "country": "США",
+      "foundedYear": 2005
+    },
+    {
+      "id": "79",
+      "name": "Blue Sky Studios",
+      "country": "США",
+      "foundedYear": 1987
+    },
+    {
+      "id": "80",
+      "name": "Skydance Media",
+      "country": "США",
+      "foundedYear": 2006
+    },
+    {
+      "id": "81",
+      "name": "MRC",
+      "country": "США",
+      "foundedYear": 2006
+    },
+    {
+      "id": "82",
+      "name": "TSG Entertainment",
+      "country": "США",
+      "foundedYear": 2012
+    },
+    {
+      "id": "83",
+      "name": "Chernin Entertainment",
+      "country": "США",
+      "foundedYear": 2009
+    },
+    {
+      "id": "84",
+      "name": "Film.UA Group",
+      "country": "Україна",
+      "foundedYear": 2002
     }
   ],
   "actors": [

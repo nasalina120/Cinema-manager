@@ -4,8 +4,7 @@ import { createPortal } from 'react-dom';
 
 import StudioForm from '../components/Studios/StudioForm';
 import StudiosList from '../components/Studios/StudiosList';
-import Pagination from '../components/UI/Pagination/Pagination';
-import { ITEMS_PER_PAGE } from '../constants/index';
+import { usePagination } from '../hooks/usePagination';
 
 import {
   fetchStudios,
@@ -13,6 +12,7 @@ import {
   selectIsFetchingStudios,
   selectStudios,
 } from '../store/slices/studiosSlice';
+import Pagination from '../components/UI/Pagination/Pagination';
 
 function StudiosPage () {
   const dispatch = useDispatch();
@@ -22,28 +22,13 @@ function StudiosPage () {
   const fetchError = useSelector(selectFetchStudiosError);
 
   const [portalContainer, setPortalContainer] = useState(null);
-  const [currentPage, setCurrentPage] = useState(1);
-
-  const totalPages = Math.ceil(studios.length / ITEMS_PER_PAGE);
-  const startIndex = (currentPage - 1) * ITEMS_PER_PAGE;
-  const visibleStudios = studios.slice(startIndex, startIndex + ITEMS_PER_PAGE);
+  const { currentPage, setCurrentPage, totalPages, visibleItems } =
+    usePagination(studios);
 
   useEffect(() => {
     dispatch(fetchStudios());
     setPortalContainer(document.getElementById('service-panel-slot'));
   }, [dispatch]);
-
-  useEffect(() => {
-    if (currentPage > totalPages && totalPages > 0) {
-      setCurrentPage(totalPages);
-    }
-  }, [currentPage, totalPages]);
-  console.log({
-    currentPage,
-    ITEMS_PER_PAGE,
-    total: studios.length,
-    visible: visibleStudios.length,
-  });
 
   return (
     <>
@@ -52,7 +37,7 @@ function StudiosPage () {
       {fetchError && <p>{fetchError}</p>}
       {!isFetching && !fetchError && (
         <>
-          <StudiosList studios={visibleStudios} />
+          <StudiosList studios={visibleItems} />
           <Pagination
             currentPage={currentPage}
             totalPages={totalPages}
