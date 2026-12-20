@@ -19,7 +19,7 @@ function Input ({ name, label, ...restProps }) {
             {error && touched && <span className={styles.error}>{error}</span>}
           </label>
         );
-      }}
+      }} 
     </Field>
   );
 }

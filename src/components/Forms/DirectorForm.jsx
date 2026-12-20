@@ -42,7 +42,9 @@ function DirectorForm () {
             placeholder='Your birthday'
           />
           <InputImg label='avatar' name='avatar' placeholder='Add images' />
-          <button type='submit' className={styles.button}>Add director</button>
+          <button type='submit' className={styles.button}>
+            Add director
+          </button>
         </Form>
       )}
     </Formik>

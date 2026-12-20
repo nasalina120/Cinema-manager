@@ -1,4 +1,3 @@
-import DirectorForm from '../Forms/DirectorForm';
 import styles from './ServicePanel.module.sass';
 
 function ServicePanel () {
